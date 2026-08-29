@@ -1,0 +1,42 @@
+{
+  "feature_names": [
+    "temperature",
+    "humidity",
+    "wind_speed",
+    "pressure",
+    "precipitation",
+    "cloud_cover",
+    "pressure_drop_24h",
+    "wind_gust_factor",
+    "coastal_dist_km",
+    "elevation_m",
+    "season_month",
+    "lat",
+    "lng"
+  ],
+  "trained_at": "2026-08-29T02:11:11Z",
+  "n_samples": 50000,
+  "model_type": "GradientBoostingClassifier + SigmoidCalibration",
+  "metrics": {
+    "cyclone": {
+      "roc_auc": 0.9597,
+      "prob_mean": 0.286,
+      "prob_max": 0.997
+    },
+    "flood": {
+      "roc_auc": 0.946,
+      "prob_mean": 0.582,
+      "prob_max": 0.997
+    },
+    "landslide": {
+      "roc_auc": 0.9497,
+      "prob_mean": 0.639,
+      "prob_max": 0.997
+    },
+    "heatwave": {
+      "roc_auc": 0.9588,
+      "prob_mean": 0.297,
+      "prob_max": 0.999
+    }
+  }
+}
